@@ -1,0 +1,144 @@
+sudo adduser alice
+[sudo] password for shiki: 
+info: Adding user `alice' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `alice' (1005) ...
+info: Adding new user `alice' (1005) with group `alice (1005)' ...
+info: Creating home directory `/home/alice' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+BAD PASSWORD: The password is shorter than 8 characters
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for alice
+Enter the new value, or press ENTER for the default
+	Full Name []: alice
+	Room Number []: 
+	Work Phone []: 
+	Home Phone []: 
+	Other []: 
+Is the information correct? [Y/n] y
+info: Adding new user `alice' to supplemental / extra groups `users' ...
+info: Adding user `alice' to group `users' ...
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo adduser bob
+info: Adding user `bob' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `bob' (1006) ...
+info: Adding new user `bob' (1006) with group `bob (1006)' ...
+info: Creating home directory `/home/bob' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+BAD PASSWORD: The password is shorter than 8 characters
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for bob
+Enter the new value, or press ENTER for the default
+	Full Name []: 
+	Room Number []: 
+	Work Phone []: 
+	Home Phone []: 
+	Other []: 
+Is the information correct? [Y/n] y
+info: Adding new user `bob' to supplemental / extra groups `users' ...
+info: Adding user `bob' to group `users' ...
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo adduser mallory
+info: Adding user `mallory' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `mallory' (1007) ...
+info: Adding new user `mallory' (1007) with group `mallory (1007)' ...
+info: Creating home directory `/home/mallory' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+BAD PASSWORD: The password is shorter than 8 characters
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for mallory
+Enter the new value, or press ENTER for the default
+	Full Name []: 
+	Room Number []: 
+	Work Phone []: 
+	Home Phone []: 
+	Other []: 
+Is the information correct? [Y/n] y
+info: Adding new user `mallory' to supplemental / extra groups `users' ...
+info: Adding user `mallory' to group `users' ...
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo groupadd awesomegroup
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo adduser alice awesomegroup
+info: Adding user `alice' to group `awesomegroup' ...
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo adduser bob awesomegroup
+info: Adding user `bob' to group `awesomegroup' ...
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ less /etc/group
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo chown -R alice:awesomegroup /home/shared
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo chmod 750 /home/shared
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo chmod 740 /home/shared/*
+chmod: cannot access '/home/shared/*': No such file or directory
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ ls
+alice  mallory    shared  shikitestuser
+bob    myappuser  shiki   shikitestuser2
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ cd shared
+bash: cd: shared: Permission denied
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ whomai
+Command 'whomai' not found, did you mean:
+  command 'whoami' from deb coreutils (9.4-3ubuntu6.2)
+Try: sudo apt install <deb name>
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ whoami
+shiki
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ su -i
+su: invalid option -- 'i'
+Try 'su --help' for more information.
+shiki@shiki-Lenovo-Legion-5-15ARH05:/home$ sudo -i
+root@shiki-Lenovo-Legion-5-15ARH05:~# cd ..
+root@shiki-Lenovo-Legion-5-15ARH05:/# cd home
+root@shiki-Lenovo-Legion-5-15ARH05:/home# dir
+alice  mallory	  shared  shikitestuser
+bob    myappuser  shiki   shikitestuser2
+root@shiki-Lenovo-Legion-5-15ARH05:/home# cd shared
+root@shiki-Lenovo-Legion-5-15ARH05:/home/shared# ls
+file1  file10  file2  file3  file4  file5  file6  file7  file8  file9
+root@shiki-Lenovo-Legion-5-15ARH05:/home/shared# sudo chmod 740 /home/shared/*
+root@shiki-Lenovo-Legion-5-15ARH05:/home/shared# su alice
+alice@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ whomai
+Command 'whomai' not found, did you mean:
+  command 'whoami' from deb coreutils (9.4-3ubuntu6.2)
+Try: apt install <deb name>
+alice@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ whoami
+alice
+alice@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ dir
+file1  file10  file2  file3  file4  file5  file6  file7  file8	file9
+alice@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ nano file1
+alice@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ cat file1
+hi this is edited by alice
+alice@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ su bob
+Password: 
+bob@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ nano file1
+bob@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ echo "bob wants to edit" >> file2.txt
+bash: file2.txt: Permission denied
+bob@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ cat file1
+hi this is edited by alice
+bob@shiki-Lenovo-Legion-5-15ARH05:/home/shared$ whoami
+bob
+
+
+
+mallory part:
+1  whoami
+    2  cd ..
+    3  cd shared
+    4  sudo adduser mallory sudo
+    5  whoami
+    6  su -i
+    7  sudo -
+    8  sudo -1
+    9  sudo -i
+   10  su -s
+   11  sudo -s
+   12  sudo root
+   13  exit
+   14  whoami
+   15  cd ..
+   16  cd home
+   17  cd shared
+   18  whoami
+   19  sudo cd shared
+   20  sudo ls /home/shared
+   21  history

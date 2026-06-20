@@ -1,0 +1,162 @@
+Cmd to set up alpine server:
+
+1 apt
+   2 apk
+   3 clear
+   4 apk install nginx-full
+   5 apk add nginx-full
+   6 apk update
+   7 apk add nginx-full
+   8 apk add nginx
+   9 apk add nmap
+  10 apk openssh-server
+  11 apk add openssh-server
+  12 wget -T 2 --spider http://localhost:8080
+  13 rc-status
+  14 ssh-keygen -A
+  15 passwd
+  16 vi /etc/ssh/sshd_config
+  17 nano /etc/ssh/sshd_config
+  18 vi /etc/ssh/sshd_config
+  19 /usr/sbin/sshd
+  20 ps aux | grep sshd
+  21 dir
+  22 ls
+  23 cd run
+  24 ls
+  25 cd /
+  26 nginx
+  27 ps aux | grep nginx
+  28 whoami
+  29 exit
+  30 nginx
+  31 ps aux | grep nginx
+  32 exit
+  33 cd run
+  34 ls
+  35 exit
+  36 ls
+  37 cd run\
+  38 ls
+  39 cd ..
+  40 history
+
+cmd to set up docker images before alpine server:
+
+cd linux-services
+  456  docker pull Alpine
+  457  docker pull alpine
+  458  docker images
+  459  docker run -it alpine:latest /bin/sh
+  460  docker run -it -p 8080:80 -p 2222:22 alpine:latest sh
+  461  docker ps -a\
+  462  docker ps -a
+  463  docker start -ai 8c87e60d694e
+  464  docker commit 8c87e60d694e alpine-nginx-ssh-server
+  465  docker images
+  466  docker run -it alpine-nginx-ssh-server:latest /bin/sh
+
+cmd to login into alpine server:
+
+ssh root@localhost -p 2222
+The authenticity of host '[localhost]:2222 ([127.0.0.1]:2222)' can't be established.
+ED25519 key fingerprint is SHA256:38kZ3XHmUaunseB3f8rJBjdp2sz9qE/OgH5p+aCV5jc.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? y
+Please type 'yes', 'no' or the fingerprint: yes
+Warning: Permanently added '[localhost]:2222' (ED25519) to the list of known hosts.
+root@localhost's password: 
+Welcome to Alpine!
+
+The Alpine Wiki contains a large amount of how-to guides and general
+information about administrating Alpine systems.
+See <https://wiki.alpinelinux.org/>.
+
+You can setup the system with the command: setup-alpine
+
+You may change this message by editing /etc/motd.
+
+b8f8e9640ad4:~# exit
+Connection to localhost closed.
+
+Zipping and unzipping practice:
+
+ls
+books      BRG-30-ISEA-A-  Documents  go       Music     Projects  snap       testfile   Videos
+books.tar  Desktop         Downloads  go-test  Pictures  Public    Templates  testfile3
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ cd books
+shiki@shiki-Lenovo-Legion-5-15ARH05:~/books$ 
+shiki@shiki-Lenovo-Legion-5-15ARH05:~/books$ ls
+12-0.txt  36-0.txt  76-0.txt
+shiki@shiki-Lenovo-Legion-5-15ARH05:~/books$ cd ..
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ ls
+books           Desktop    go       Pictures  snap       testfile3
+books.tar       Documents  go-test  Projects  Templates  Videos
+BRG-30-ISEA-A-  Downloads  Music    Public    testfile
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ rm -rf books.tar
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ ls
+books           Documents  go-test   Projects  Templates  Videos
+BRG-30-ISEA-A-  Downloads  Music     Public    testfile
+Desktop         go         Pictures  snap      testfile3
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ ls books
+12-0.txt  36-0.txt  76-0.txt
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ tar cf books.tar books
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ ls
+books           Desktop    go       Pictures  snap       testfile3
+books.tar       Documents  go-test  Projects  Templates  Videos
+BRG-30-ISEA-A-  Downloads  Music    Public    testfile
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ bzip2 books.tar
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ ls
+books           Desktop    go       Pictures  snap       testfile3
+books.tar.bz2   Documents  go-test  Projects  Templates  Videos
+BRG-30-ISEA-A-  Downloads  Music    Public    testfile
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ ls -la
+total 480
+drwxr-x--- 30 shiki shiki   4096 Jun 17 11:52 .
+drwxr-xr-x 10 root  root    4096 Jun 16 18:08 ..
+-rw-------  1 shiki shiki   9918 Jun 16 10:25 .bash_history
+-rw-r--r--  1 shiki shiki    220 Mar 31  2024 .bash_logout
+-rw-r--r--  1 shiki shiki   4306 Jan 17 11:10 .bashrc
+drwxrwxr-x  2 shiki shiki   4096 Jun  7 12:34 books
+-rw-rw-r--  1 shiki shiki 315649 Jun 17 11:52 books.tar.bz2
+drwxrwxr-x  6 shiki shiki   4096 Jun 16 18:04 BRG-30-ISEA-A-
+drwx------ 26 shiki shiki   4096 Jun 16 10:06 .cache
+drwx------ 24 shiki shiki   4096 Jun  7 09:06 .config
+drwx------  3 shiki shiki   4096 Apr 18 21:10 .copilot
+drwxr-xr-x  2 shiki shiki   4096 Nov  2  2025 Desktop
+drwx------  3 shiki shiki   4096 Nov 15  2025 .docker
+drwxr-xr-x  2 shiki shiki   4096 Nov  2  2025 Documents
+drwxrwxr-x  3 shiki shiki   4096 Nov 15  2025 .dotnet
+drwxr-xr-x  5 shiki shiki   4096 Jun 16 21:06 Downloads
+-rw-rw-r--  1 shiki shiki     84 Nov 16  2025 .gitconfig
+drwx------  3 shiki shiki   4096 Jun 13 22:06 .gnupg
+drwxrwxr-x  3 shiki shiki   4096 Jan 17 11:12 go
+drwxrwxr-x  2 shiki shiki   4096 Jan 17 11:13 go-test
+drwxrwxr-x  2 shiki shiki   4096 Apr 13 01:48 .gphoto
+-rw-------  1 shiki shiki     20 Jun 16 18:09 .lesshst
+drwx------  4 shiki shiki   4096 Nov  2  2025 .local
+drwxr-xr-x  2 shiki shiki   4096 Nov  2  2025 Music
+-rw-------  1 shiki shiki      0 Jun  3 23:58 .node_repl_history
+drwxrwxr-x  5 shiki shiki   4096 Apr 19 00:53 .npm
+drwxrwxr-x  8 shiki shiki   4096 Jan 12 22:26 .nvm
+drwxr-xr-x  3 shiki shiki   4096 Nov 15  2025 Pictures
+drwx------  3 shiki shiki   4096 Nov 15  2025 .pki
+-rw-r--r--  1 shiki shiki    807 Mar 31  2024 .profile
+drwxrwxr-x  8 shiki shiki   4096 Apr 18 21:09 Projects
+drwxr-xr-x  2 shiki shiki   4096 Nov  2  2025 Public
+drwx------  7 shiki shiki   4096 Jun  7 09:53 snap
+drwx------  2 shiki shiki   4096 Jun  7 12:08 .ssh
+-rw-r--r--  1 shiki shiki      0 Nov 15  2025 .sudo_as_admin_successful
+drwxr-xr-x  2 shiki shiki   4096 Nov  2  2025 Templates
+-rw-rw-r--  1 shiki shiki     27 Jun  2 20:54 testfile
+-rw-rw-r--  1 shiki shiki     27 Jun  2 20:54 testfile3
+drwxr-xr-x  2 shiki shiki   4096 Nov  2  2025 Videos
+drwxrwxr-x  4 shiki shiki   4096 Nov 15  2025 .vscode
+drwxrwxr-x  3 shiki shiki   4096 Jun  5 19:58 .vscode-shared
+-rw-rw-r--  1 shiki shiki    161 Jan 17 11:05 .wget-hsts
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ bunzip2 books.tar.bz2
+shiki@shiki-Lenovo-Legion-5-15ARH05:~$ tar -xvf books.tar
+books/
+books/76-0.txt
+books/36-0.txt
+books/12-0.txt

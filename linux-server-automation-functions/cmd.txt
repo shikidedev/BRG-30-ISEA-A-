@@ -1,0 +1,65 @@
+mkdir linux-server-automation-functions && cd linux-server-automation-functions
+  533  touch cmd.txt
+  534  touch somecode.sh && nano somecode.sh
+  535  chmod 777 somecode.sh
+  536  ./somecode.sh
+  537  nano somecode.sh
+  538  ./somecode.sh
+  539  nano somecode.sh
+  540  ./somecode.sh
+  541  nano somecode.sh
+  542  ./somecode.sh
+  543  mkdir documents
+  544  mkdir backup
+  545  cd documents
+  546  mkdir -p testfolder
+  547  touch file1 file2 file3 file4 file5 testfolder/file11 testfolder/file22 testfolder/file33 testfolder/file44 testfolder/file55
+  548  cd ..
+  549  touch testscript.sh
+  550  nano testscript.sh
+  551  chmod 777 testscript.sh
+  552  ./testscript.sh
+  553  ls
+  554  pwd
+  555  mv /home/shiki/BRG-30-ISEA-A-/linux-server-automation-functions/testcript.sh /usr/bin/testscript.sh
+  556  mv /home/shiki/BRG-30-ISEA-A-/linux-server-automation-functions/testcript.sh /usr/bin/
+  557  touch testscript
+  558  rm -rf testscript
+  559  mkdir testscript
+  560  mv testscript.sh testscript
+  561  ls
+  562  ls testscript
+  563  sudo mv /home/shiki/BRG-30-ISEA-A-/linux-server-automation-functions/testscript /usr/bin/testscript
+  564  ls /usr/bin/testscript
+  565  cd /
+  566  testscript
+  567  cd /usr/bin/testscript
+  568  ls
+  569  chmod +x /usr/bin/testscript
+  570  testscript
+  571  nano /usr/bin/testscript
+  572  ls
+  573  nano testscript.sh
+  574  cd ..
+  575  nano testscript
+  576  ls
+  577  grep "testscript"
+  578  ls testscript
+  579  rm -rf testscript/testscript.sh
+  580  ls testscript
+  581  nano /usr/bin/testscript
+  582  rm -rf testscript
+  583  sudo rm -rf testscript
+  584  ls testscript
+  585  nano testscript
+  586  sudo nano testscript
+  587  ls testscript
+  588  cd testscript
+  589  chmod +x /usr/bin/testscript
+  590  sudo chmod +x /usr/bin/testscript
+  591  cd /
+  592  testscript
+  593  cd /etc/crontab
+  594  sudo nano /etc/crontab
+  595  echo $PATH
+  596  history

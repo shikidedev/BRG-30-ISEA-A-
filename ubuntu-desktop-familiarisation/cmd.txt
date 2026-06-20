@@ -1,0 +1,73 @@
+309  mkdir BRG-30-ISEA-A-
+  310  cd BRG-30-ISEA-A-
+  311  code .
+  312  git remote add origin https://github.com/shikidedev/BRG-30-ISEA-A-.git
+  313  git init
+  314  git remote add origin https://github.com/shikidedev/BRG-30-ISEA-A-.git
+  315  git remote -v
+  316  clear
+  317  ps -e
+  318  top
+  319  ls
+  320  mkdir ubuntu-desktop-familiarisation
+  321  ps -e
+  322  top
+  323  ls
+  324  ls -la
+  325  touch testfile
+  326  gedit testfile
+  327  apt show build-essential
+  328  dir
+  329  cd ubuntu-desktop-familiarisation
+  330  touch testfile
+  331  nano testfile
+  332  apt show-cache build-cache
+  333  apt show-cache build-essential
+  334  apt show build-essential
+  335  nano testfile
+  336  dir
+  337  cat testfile
+  338  less testfile
+  339  cp testfile testfile2
+  340  ls
+  341  mv testfile2 testfile3
+  342  ls
+  343  ls -lah
+  344  uname -a
+  345  lsb_release -a
+  346  hostnamectl
+  347  ls -alt
+  348  whoami
+  349  adduser shikitestuser
+  350  sudo adduser shikitestuser
+  351  adduser shikitestuser2
+  352  sudo adduser shikitestuser2
+  353  sudo whoami
+  354  whoami
+  355  ip a
+  356  less /etc/hosts
+  357  ping localhost
+  358  sudo nano /etc/hosts
+  359  ping GoogleEpicDNS
+  360  nslookup google.com
+  361  whois google.com
+  362  ip a
+  363  lsusb
+  364  lspci
+  365  less /proc/cpuinfo
+  366  lsusb > output_of_lsusb
+  367  less output_of_lsusb
+  368  cat output_of_lsusb
+  369  ls -la output_of_lsusb
+  370  rm output_of_lsusb
+  371  less /etc/apt/sources.list
+  372  touch hello_world.c
+  373  nano hello_world.c
+  374  cat hello_world.c
+  375  gcc hello_world.c -o hello_world_executable
+  376  ./hello_world_executable
+  377  chmod 777 hello_world_executable
+  378  ls -lah
+  379  less hello_world.c
+  380  less hello_world_executable
+  381  history

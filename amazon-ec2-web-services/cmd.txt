@@ -1,0 +1,33 @@
+history
+    1  cd /
+    2  nginx -t
+    3  systemctl restart nginx
+    4  nginx -t
+    5  ss -tlnp | grep ':80'
+    6  systemctl status nginx -l
+    7  curl localhost
+    8  curl ifconfig.me
+    9  ls /usr/sbin/nginx
+   10  ls /usr/sbin
+   11  nginx -T
+   12  nginx -T | grep "root "
+   13  cat /usr/share/nginx/html/index.html
+   14  nano /usr/share/nginx/html/index.html
+   15  ls
+   16  ls media
+   17  cd mdeia
+   18  cd media
+   19  ls
+   20  wget http://www.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.pdf
+   21  ls
+   22  ls var/www/html
+   23  mv EECS-2009-28.pdf /usr/share/nginx/html
+   24  ls
+   25  cd /usr/share/nginx/html && ls
+   26  mkdir article
+   27  mv cp EECS-2009-28.pdf article
+   28  mv EECS-2009-28.pdf article
+   29  ls
+   30  ls article
+   31  nano index.html
+   32  history

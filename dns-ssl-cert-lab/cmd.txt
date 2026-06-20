@@ -1,0 +1,73 @@
+1  dnf install nginx
+    2  nano /var/www/html/index.html
+    3  ls /var/www/html
+    4  ls /var/www
+    5  cd /
+    6  ls
+    7  ls var
+    8  ls lib
+    9  sudo systemctl nginx
+   10  nginx
+   11  sudo systemctl enable nginx
+   12  systemctl start nginx
+   13  systemctl status nginx
+   14  sudo nginx -t
+   15  cat /etc/nginx/nginx.conf
+   16  curl ifconfig.me
+   17  sudo systemctl status nginx
+   18  nginx systemctl restart nginx
+   19  systemctl restart nginx
+   20  systemctl status nginx.service
+   21  journalctl -xeu nginx.service
+   22  cd /
+   23  nginx -t
+   24  systemctl restart nginx
+   25  nginx -t
+   26  ss -tlnp | grep ':80'
+   27  systemctl status nginx -l
+   28  curl localhost
+   29  curl ifconfig.me
+   30  ls /usr/sbin/nginx
+   31  ls /usr/sbin
+   32  nginx -T
+   33  nginx -T | grep "root "
+   34  cat /usr/share/nginx/html/index.html
+   35  nano /usr/share/nginx/html/index.html
+   36  ls
+   37  ls media
+   38  cd mdeia
+   39  cd media
+   40  ls
+   41  wget http://www.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.pdf
+   42  ls
+   43  ls var/www/html
+   44  mv EECS-2009-28.pdf /usr/share/nginx/html
+   45  ls
+   46  cd /usr/share/nginx/html && ls
+   47  mkdir article
+   48  mv cp EECS-2009-28.pdf article
+   49  mv EECS-2009-28.pdf article
+   50  ls
+   51  ls article
+   52  nano index.html
+   53  history
+   54  exit
+   55  curl ifconfig.me
+   56  dnf install -y certbot python3-certbot-nginx
+   57  certbot --nginx
+   58  certbot install --cert-name enrico-dev.duckdns.org
+   59  certbot --nginx -d enricotest.duckdns.org
+   60  certbot --nginx -d enrico-dev.duckdns.org
+   61  nginx -T | grep server_name
+   62  nano /etc/nginx/nginx.conf
+   63  nginx -t
+   64  systemctl reload nginx
+   65  curl -H "Host: enrico-dev.duckdns.org" http://localhost
+   66  certbot --nginx -d enrico-dev.duck.dns.org
+   67  certbot --nginx -d enrico-dev.duckdns.org
+   68  certbot renew --dry-run
+   69  dig enrico-dev.duckdns.org
+   70  dig CAA duckdns.org
+   71  dig CAA enrico-dev.duckdns.org
+   72  certbot renew --dry-run
+   73  history

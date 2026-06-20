@@ -1,0 +1,40 @@
+510  bunzip2 books.tar.bz2
+  511  tar -xvf books.tar
+  512  ls
+  513  bzip2 books.tar
+  514  ls
+  515  mkdir filesystems
+  516  rm -rf filesystems
+  517  ls
+  518  bunzip2 books.tar.bz2
+  519  tar -xvf book.tar
+  520  tar -xvf books.tar
+  521  ls
+  522  find books -name "file.txt"
+  523  find books -name "file1.txt"
+  524  find /books -name "file1.txt"
+  525  cd books
+  526  ls
+  527  pwd
+  528  cd ..
+  529  find /home/shiki/books -name "file.txt"
+  530  find /home/shiki/books -name "file1.txt"
+  531  find /home/shiki/books -name "12-0.txt"
+  532  cat /home/shiki/books/12-0.txt
+  533  find /home/shiki/books -type f -exec grep -H 'life' {} \;
+  534  grep -r "life" /home/shiki/books
+  535  grep -r -C 3 foo /home/shiki/books/12-0.txt
+  536  cd books
+  537  find $1 -type f -exec stat --format '%Y :%y %n' "{}" \; | sort -nr | cut -d: -f2- | head
+  538  find /path/to/where/you/search/from -type f -printf '%T+ %p\n' | sort | head -n 20
+  539  find . -type f -printf '%T+ %p\n' | sort | head -n 20
+  540  find . -type f -size 68c -exec ls {} \;
+  541  ls -lah
+  542  find . -type f -size 4K -exec ls {} \;
+  543  find . -type f -size 4k -exec ls {} \;
+  544  find . -type f -size -4k -exec ls {} \;
+  545  find . -type f -size -169k -exec ls {} \;
+  546  find /home/shiki/books -type f -size +512k -exec ls -lh {} \;
+  547  du -a . | sort -n -r | head -n 20
+  548  sed -e 's/\s/\n/g' < 76-0.txt | sort | uniq -c | sort -nr | head  -200
+  549  history
