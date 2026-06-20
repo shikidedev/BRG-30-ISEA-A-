@@ -13,7 +13,7 @@ Cmd to set up alpine server:
   11 apk add openssh-server
   12 wget -T 2 --spider http://localhost:8080
   13 rc-status
-  14 ssh-keygen -A
+  14 ssh-keygen -A 
   15 passwd
   16 vi /etc/ssh/sshd_config
   17 nano /etc/ssh/sshd_config
